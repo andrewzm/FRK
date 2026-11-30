@@ -160,7 +160,7 @@ number of basis functions in each row or column equal to three times the
 value of `regular` in the coarsest resolution. Subsequent resolutions
 have thrice the number of basis functions in each row or column. If
 `regular = 0`, then the function
-[`fmesher::fm_nonconvex_hull_inla()`](https://inlabru-org.github.io/fmesher/reference/fm_nonconvex_hull_inla.html)
+[`fmesher::fm_nonconvex_hull_inla()`](https://inlabru-org.github.io/fmesher/reference/fmesher-deprecated.html)
 is used to construct a (non-convex) hull around the data. The buffer and
 smoothness of the hull is determined by the parameter `convex`. Once the
 domain boundary is found,

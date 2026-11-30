@@ -3,6 +3,7 @@
 The package `FRK` is available on CRAN! To install, please type
 
 ``` r
+
 install.packages("FRK")
 ```
 
@@ -10,6 +11,7 @@ To install the most recent development version, please load `devtools`
 and type
 
 ``` r
+
 install_github("andrewzm/FRK", dependencies = TRUE, build_vignettes = TRUE)
 ```
 
@@ -94,6 +96,7 @@ License: GPL (\>= 2)
 ### Gaussian data
 
 ``` r
+
 library("FRK")
 library("sp")
 library("ggplot2")
@@ -132,6 +135,7 @@ available in `FRK` are the binomial, negative-binomial, gamma, and
 inverse-Gaussian distributions.
 
 ``` r
+
 ## Simulate Poisson data using the previous example's data to construct a mean
 zdf$z <- rpois(m, lambda = zdf$z^2)
 
@@ -159,6 +163,7 @@ Prediction interval width of the mean response.
 We now analyse spatio-temporal data, using the NOAA dataset.
 
 ``` r
+
 ## Setup
 library("spacetime")
 

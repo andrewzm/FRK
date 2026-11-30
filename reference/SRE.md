@@ -457,8 +457,7 @@ fitting, or provided by the user via the argument `known_sigma2fs`.
 When the data is Gaussian, and an identity link function is used, the
 preceding model simplifies considerably: Specifically,
 
-***Z** = **C**_(Z)**Y** + **C**_(Z)**δ** + **e**,  
-*
+***Z** = **C**_(Z)**Y** + **C**_(Z)**δ** + **e**,  *
 
 where ***Z*** is the data vector, ***δ*** is systematic error at the BAU
 level, and ***e*** represents independent measurement error.
@@ -644,7 +643,13 @@ S <- SRE.fit(S, n_EM = 2, tol = 0.01, print_lik = TRUE)
 #>       universal kriging is done by default. However this is only the case when
 #>       method = 'TMB'. When method = 'EM', simple kriging is done, irrespective of
 #>       what the argument simple_kriging_fixed is set to.
-#>   |                                                                              |                                                                      |   0%  |                                                                              |===================================                                   |  50%  |                                                                              |======================================================================| 100%
+#> 
+  |                                                                            
+  |                                                                      |   0%
+  |                                                                            
+  |===================================                                   |  50%
+  |                                                                            
+  |======================================================================| 100%
 #> Maximum EM iterations reached
 
 
@@ -667,7 +672,7 @@ info_fit(S)
 #> [1] 1 2
 #> 
 #> $plot_lik$llk
-#> [1] -356.1047 -350.2567
+#> [1] -337.1287 -329.4578
 #> 
 #> $plot_lik$ylab
 #> [1] "log likelihood"
@@ -678,13 +683,13 @@ info_fit(S)
 #> 
 #> $time
 #>    user  system elapsed 
-#>   0.240   0.372   0.205 
+#>   0.617   0.002   0.211 
 #> 
 logLik(S)
-#> [1] -349.8645
+#> [1] -328.9443
 coef(S)
 #> Intercept 
-#>  3.097504 
+#>  3.117274 
 
 ## Predict over BAUs
 pred <- predict(S)
