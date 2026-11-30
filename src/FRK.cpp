@@ -177,7 +177,8 @@ Type objective_function<Type>::operator() ()
     // Compute the matrix coefficients and store them in the triplet list.
     if (K_type == "neighbour") {
       for (int j = start_x; j < start_x + nnz[k]; j++) {  
-        (row_indices[j] == col_indices[j]) ? coef = tau[k] * (x[j] + sigma2[k] + epsilon) : coef = -tau[k] * x[j]; 
+        // Off-diagonal x[j] is already -1 (signed precision from .sparse_Q); diagonal x[j] is the neighbour count.
+        (row_indices[j] == col_indices[j]) ? coef = tau[k] * (x[j] + sigma2[k] + epsilon) : coef = tau[k] * x[j]; 
         tripletList.push_back(T(row_indices[j] - start_eta, col_indices[j] - start_eta, coef));
       }
     } else if (K_type == "block-exponential") {
